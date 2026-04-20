@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 7th Anniversary</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 520px;
+            width: 100%;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 1.8em;
+            animation: slideDown 1s ease;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1em;
+            animation: fadeInText 2s ease;
+        }
+
+        .gallery {
+            margin-top: 15px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            animation: fadeIn 2s ease;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .heart {
+            font-size: 40px;
+            margin-top: 10px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeInText {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Mobile optimization */
+        @media (max-width: 480px) {
+            h1 { font-size: 1.5em; }
+            p { font-size: 0.95em; }
+            .container { padding: 20px; }
+            .gallery img { height: 120px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy 7th Anniversary, Mette ❤️</h1>
+        <p>
+            Mette, I just want to say sorry for always making you mad and for all my shortcomings. I know I’m not perfect, but I’m truly grateful that God gave me someone like you. You are a blessing in my life, and I thank Him every day for you.
+        </p>
+        <p>
+            I pray that God will always be the center of our relationship, guiding us and strengthening us no matter what we go through. Please know that I’m always here for you. I will stand by your side, especially during your hard times, and I will always include you in my prayers.
+        </p>
+        <p>
+            I hope we continue to grow stronger together. You are the one I want to spend my life with—the one I want to marry and be with forever. No matter what challenges come our way, let’s stay strong and hold on to each other.
+        </p>
+        <p>
+            I love you always. Happy 7th anniversary, my love.
+        </p>
+
+        <!-- Photo Gallery -->
+        <div class="gallery">
+            <img src="/mnt/data/photo_2026-04-20_21-05-58.jpg" alt="Our Memory">
+        </div>
+
+        <div class="heart">❤️</div>
+    </div>
+    <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</body>
+</html>
